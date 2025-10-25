@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="200" viewBox="0 0 1400 200" role="img" aria-labelledby="title desc">
+  <title>Paleta de colores - Proporción áurea</title>
+  <desc>Franjas horizontales: #FF0000, #FF7F00, #FFFF00, #7FFF00, #00FF00, #00FF7F, #007FFF</desc>
+  <rect x="0" y="0" width="200" height="200" fill="#FF0000"/>
+  <rect x="200" y="0" width="200" height="200" fill="#FF7F00"/>
+  <rect x="400" y="0" width="200" height="200" fill="#FFFF00"/>
+  <rect x="600" y="0" width="200" height="200" fill="#7FFF00"/>
+  <rect x="800" y="0" width="200" height="200" fill="#00FF00"/>
+  <rect x="1000" y="0" width="200" height="200" fill="#00FF7F"/>
+  <rect x="1200" y="0" width="200" height="200" fill="#007FFF"/>
+</svg>
